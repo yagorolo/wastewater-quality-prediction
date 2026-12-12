@@ -77,10 +77,6 @@ Se utilizaron las fórmulas originales de cada regresión, los retardos de 14 y 
 No se ha instalado R ni ejecutado los scripts R en esta revisión. La equivalencia de las instrucciones no certifica por sí sola la reproducción numérica integral.
 
 
-## Actualización: ejecución local del 12/12/2026
-
-La persona autora del TFG ejecutó los scripts en RStudio (R 4.5.2, Windows 11) y compartió las salidas de consola. La revisión de esta edición candidata se ha realizado sobre dichas salidas y mediante comparación estática de archivos; no se ha ejecutado R en el entorno de preparación del repositorio.
-
 ### Cambios posteriores a la primera edición modular
 
 - `03_integracion_analisis_hidraulico.R`: el operador `+` aislado se une a la expresión anterior `scale_fill_gradient(...) +`. Es la corrección sintáctica que el autor ejecutó con éxito. No se cambian datos, cálculos ni capas del gráfico.
@@ -142,7 +138,7 @@ El módulo 10 reprodujo las métricas de los seis modelos no lineales de pH y lo
 
 ## Cierre de la prueba de ejecución local (12/12/2026)
 
-El autor ejecutó la secuencia documentada de la edición candidata: 04, 05a, 05b, 06, 07, 08, 01, 02, 03, 09 y 10. La consola llegó a `EJECUCIÓN COMPLETADA` sin errores. La salida compartida reproduce los valores de las 36 métricas principales, los resultados de `rf_caret_ph_q$results`, `comparacion_global_ph` y `mejora_ph` a todos los decimales mostrados en la comprobación previa. No se certifica igualdad binaria de objetos ni se afirma haber ejecutado R en el entorno de preparación del repositorio. Los indicadores hidráulicos y de intrusión se contrastaron en las pruebas anteriores; no se volvieron a imprimir todos ellos en esta última prueba.
+Se ejecutó la secuencia documentada de la edición candidata: 04, 05a, 05b, 06, 07, 08, 01, 02, 03, 09 y 10. La consola llegó a `EJECUCIÓN COMPLETADA` sin errores. La salida compartida reproduce los valores de las 36 métricas principales, los resultados de `rf_caret_ph_q$results`, `comparacion_global_ph` y `mejora_ph` a todos los decimales mostrados en la comprobación previa. No se certifica igualdad binaria de objetos ni se afirma haber ejecutado R en el entorno de preparación del repositorio. Los indicadores hidráulicos y de intrusión se contrastaron en las pruebas anteriores; no se volvieron a imprimir todos ellos en esta última prueba.
 
 La última ejecución notificó 13 avisos en los módulos 04–08 y un aviso de compilación de `caret` en el módulo 09. Los 13 avisos de la comprobación previa se habían identificado como ocho de compilación y cinco de correlación con desviación estándar cero; no se dispone del detalle de los 13 avisos de esta última ejecución. No se han ocultado advertencias.
 
