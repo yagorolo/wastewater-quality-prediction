@@ -118,4 +118,4 @@ Título original: *Desarrollo de modelos predictivos basados en inteligencia art
 
 Tutora: Marina Díaz Piloñeta. Cotutor: Valeriano Álvarez Cabal.
 
-Este repositorio recoge el código desarrollado, la metodología empleada y una selección de los resultados obtenidos durante el Trabajo Fin de Grado. Los datos originales de la instalación y la memoria académica completa no se incluyen en el repositorio.
+Este repositorio recoge el código fuente, la metodología y una selección de los resultados obtenidos durante el Trabajo Fin de Grado, con el objetivo de documentar el trabajo realizado y facilitar la comprensión del proceso de análisis y modelización. Los conjuntos de datos originales y la memoria académica completa no se incluyen en el repositorio.
