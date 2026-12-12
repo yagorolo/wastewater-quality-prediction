@@ -118,4 +118,4 @@ Título original: *Desarrollo de modelos predictivos basados en inteligencia art
 
 Tutora: Marina Díaz Piloñeta. Cotutor: Valeriano Álvarez Cabal.
 
-Esta edición está preparada para revisión local o repositorio privado. Los datos originales y la memoria completa no se incluyen. La difusión pública del código, las figuras y los resultados de la instalación queda pendiente de confirmar los permisos correspondientes. No se asigna una licencia de redistribución sin autorización.
+Este repositorio recoge el código desarrollado, la metodología empleada y una selección de los resultados obtenidos durante el Trabajo Fin de Grado. Los datos originales de la instalación y la memoria académica completa no se incluyen en el repositorio.
