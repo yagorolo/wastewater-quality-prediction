@@ -1,0 +1,24 @@
+# Datos y objetos locales de R
+*.csv
+*.CSV
+*.xlsx
+*.xls
+*.rds
+*.RDS
+*.RData
+*.rda
+.Rhistory
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+# Documentación original y archivos locales
+*.pdf
+*.docx
+.DS_Store
+Thumbs.db
+.env
+
+# Salidas locales de R
+Rplots.pdf
+Rplots*.png
+.Rproj.user/
